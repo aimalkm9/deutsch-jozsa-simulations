@@ -1,0 +1,14 @@
+
+==============================================================================
+DEUTSCH ALGORITHM — RESULT READ FROM SIMULATED CCD SCAN
+==============================================================================
+Oracle           | DP in H-arm | DP in V-arm | Peak (mod 180) | Verdict
+------------------------------------------------------------------------------
+f1(x) = 0        | True        | True        |       45.0 deg | constant (diagonal)
+f2(x) = 1        | False       | False       |       45.0 deg | constant (diagonal)
+f3(x) = x        | True        | False       |      135.0 deg | balanced (anti-diagonal)
+f4(x) = x XOR 1  | False       | True        |      135.0 deg | balanced (anti-diagonal)
+==============================================================================
+Figures and data saved to: output/
+==============================================================================
+
