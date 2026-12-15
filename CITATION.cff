@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Deutsch-Jozsa algorithm simulations: Qiskit circuit and optical (OAM/polarisation) realisation"
+type: software
+authors:
+  - family-names: Khan
+    given-names: Aimal
+    affiliation: "COMSATS University Islamabad"
+date-released: 2026-12-15
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/aimalkm9/deutsch-jozsa-simulations"
